@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/●%20Dispon%C3%ADvel-161B22?style=for-the-badge&labelColor=161B22&color=3FB950&logoColor=3FB950" alt="Disponível"/>
-  <img src="https://img.shields.io/badge/📍%20Fazenda%20Rio%20Grande%2C%20PR-161B22?style=for-the-badge" alt="Local"/>
+  <img src="https://img.shields.io/badge/📍%20Curitiba%2C%20PR-161B22?style=for-the-badge" alt="Local"/>
   <img src="https://komarev.com/ghpvc/?username=SnoopBoby&label=VISITAS&color=A371F7&style=for-the-badge" alt="Visitas"/>
 </p>
 
@@ -98,12 +98,12 @@ Jogo de leitura em voz alta com visual de biblioteca arcana de RPG. O aluno lê 
 <tr>
 <td width="50%" valign="top">
 
-### 📟 Mural E-Ink
-<img src="https://img.shields.io/badge/Para%20Kindle-3FB950?style=flat-square"/>
+### 📂 Classic
+<img src="https://img.shields.io/badge/Plataforma%20web-3FB950?style=flat-square"/>
 
-Mural de mensagens para duas pessoas, pensado para o navegador do Kindle e telas E-Ink. HTML e CSS puros, alto contraste e coluna única, com Flask no servidor.
+Plataforma para professores guardarem, organizarem e compartilharem arquivos com os alunos. Pastas com arrastar e soltar, turmas, trabalhos com prazo e entregas, recados e visualizador integrado de PDF, Word, planilhas, slides e vídeo.
 
-`Python` `Flask` `HTML` `CSS`
+`JavaScript` `Node.js` `MySQL` `Educação`
 
 </td>
 <td width="50%" valign="top">
