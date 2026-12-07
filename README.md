@@ -31,7 +31,6 @@
 | 🟢 **Status** | Disponível |
 | 🛠️ **Fazendo** | Construindo meu portfólio |
 | 📚 **Estudando** | Planejamento e Controle da Produção |
-| 🎯 **Próximo** | Concluir o TCC |
 
 ### ▸ Terminal
 
@@ -77,7 +76,7 @@ React             ████████████░░░░░░░░  
 <tr>
 <td width="50%" valign="top">
 
-### 🧊 Krovan Steam
+### 🧊 SandSteam
 <img src="https://img.shields.io/badge/Em%20constru%C3%A7%C3%A3o-A371F7?style=flat-square"/>
 
 Editor de modelos 3D para impressão que segue instruções escritas: pedir um segurador de copos funcional resulta no modelo com especificações, partes e arquivos do projeto. Visual cyberpunk em bordô, roxo e rosa.
@@ -118,18 +117,6 @@ Ferramenta de acesso e suporte remoto em Python, distribuída como programa de t
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-
-### ☀️ TCC SCADA × PCP
-<img src="https://img.shields.io/badge/Acad%C3%AAmico-A371F7?style=flat-square"/>
-
-Trabalho de conclusão de curso sobre a integração do SCADA na fabricação de painéis solares, aplicada ao PCP. Empresa fictícia SolarTech, métodos Canvas, SMART e Ishikawa, análise do antes e depois e estimativa de ROI, com relatório em ABNT.
-
-`SCADA` `PCP` `ABNT` `Trabalho em grupo`
-
-</td>
-</tr>
 </table>
 
 <sub>🔒 Alguns repositórios são privados. Quer ver algum projeto de perto? Fala comigo.</sub>
@@ -140,7 +127,7 @@ Trabalho de conclusão de curso sobre a integração do SCADA na fabricação de
 
 ```text
   ●  FORMAÇÃO   Planejamento e Controle da Produção
-  │             Curso em andamento, com TCC sobre a integração do SCADA ao PCP.
+  │             Curso técnico em andamento.
   │
   ●  PROJETOS   Aplicações web em português
   │             Ferramentas em HTML, JavaScript, React e Python, do texto à tela.
