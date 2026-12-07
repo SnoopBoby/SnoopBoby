@@ -1,127 +1,183 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Xavier&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Dev%20Web%20%7C%20Python%20%7C%20Apps%20com%20IA%20%7C%203D&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:A371F7&height=210&section=header&text=Xavier&fontSize=72&fontColor=0D1117&animation=fadeIn&fontAlignY=36&desc=Aplica%C3%A7%C3%B5es%20web%20%7C%20Python%20e%20JavaScript%20%7C%20PCP&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://github.com/SnoopBoby">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Construindo+ferramentas+com+IA+%F0%9F%A4%96;Web%2C+Python+e+automa%C3%A7%C3%A3o+%E2%9A%99%EF%B8%8F;Modelagem+e+impress%C3%A3o+3D+%F0%9F%A7%8A;Linux+no+dia+a+dia+%F0%9F%90%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+Criador+de+aplica%C3%A7%C3%B5es+web;%3E+Desenvolvedor+Python+e+JavaScript;%3E+Estudante+de+Planejamento+e+Controle+da+Produ%C3%A7%C3%A3o" alt="Funções" />
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=SnoopBoby&label=Visitas&color=1f6feb&style=flat-square" alt="Visitas"/>
-  <img src="https://img.shields.io/badge/📍-Fazenda%20Rio%20Grande%2C%20PR-8957e5?style=flat-square" alt="Local"/>
+  <img src="https://img.shields.io/badge/●%20Dispon%C3%ADvel-161B22?style=for-the-badge&labelColor=161B22&color=3FB950&logoColor=3FB950" alt="Disponível"/>
+  <img src="https://img.shields.io/badge/📍%20Fazenda%20Rio%20Grande%2C%20PR-161B22?style=for-the-badge" alt="Local"/>
+  <img src="https://komarev.com/ghpvc/?username=SnoopBoby&label=VISITAS&color=A371F7&style=for-the-badge" alt="Visitas"/>
 </p>
 
 </div>
 
----
+<br/>
 
-## 🧑‍💻 Sobre mim
+## ✦ Sobre mim
 
-```js
-const xavier = {
-  local:      "Fazenda Rio Grande, PR – Brasil 🇧🇷",
-  foco:       ["Desenvolvimento web", "Python", "Aplicações com IA"],
-  formacao:   "Técnico em Planejamento e Controle da Produção (PCP)",
-  extras:     ["Impressão 3D", "Desenho técnico", "Manutenção de hardware"],
-  sistema:    "Linux 🐧",
-  agora:      "Criando ferramentas que usam IA para resolver problemas reais",
-};
-```
-
-- 🤖 Integro **LLMs (Claude API)** em apps web: assistentes, ferramentas de texto e automações
-- 🌐 Desenvolvo **sites e sistemas** completos, do front ao back-end
-- 🧊 Trabalho com **modelagem e impressão 3D** e desenho técnico
-- ⚙️ Venho do **PCP**: gosto de processos, dados e sistemas que funcionam
-
----
-
-## 🛠️ Tecnologias
-
-<div align="center">
-
-**Linguagens & Front-end**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,python&theme=dark" />
-
-**Back-end, dados & deploy**
-
-<img src="https://skillicons.dev/icons?i=nodejs,flask,sqlite,git,github,vercel&theme=dark" />
-
-**Ferramentas & sistemas**
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,vscode,blender&theme=dark" />
+> Construo aplicações web em português, do código ao visual. Escrevo em **HTML, JavaScript, React e Python** para que cada ferramenta resolva uma tarefa de verdade: escrever, organizar, corrigir ou ler em voz alta.
+>
+> Estudo **Planejamento e Controle da Produção** e levo para o código o olhar de processo: *o que entra, o que sai e como medir a diferença.*
 
 <br/>
 
-<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-<img src="https://img.shields.io/badge/Impress%C3%A3o%203D-FF6F00?style=for-the-badge&logo=prusa3d&logoColor=white"/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</div>
+### ◉ Agora
+
+| | |
+|:--|:--|
+| 🟢 **Status** | Disponível |
+| 🛠️ **Fazendo** | Construindo meu portfólio |
+| 📚 **Estudando** | Planejamento e Controle da Produção |
+| 🎯 **Próximo** | Concluir o TCC |
+
+</td>
+<td width="50%" valign="top">
+
+### ▸ Terminal
+
+```console
+xavier@dev:~$ whoami
+Xavier · dev web · Python & JS
+
+xavier@dev:~$ cat stack.txt
+Flask · React · SQLite · Linux
+
+xavier@dev:~$ ls ./interesses
+impressao-3d/  desenho-tecnico/
+processos-pcp/  hardware/
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Projetos em destaque
+## ◆ Habilidades
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,flask,js,react,html,css,sqlite,linux,git,blender&theme=dark&perline=10" />
+
+</div>
+
+<br/>
+
+```text
+HTML e CSS        ██████████████████░░   90%
+Python            ████████████████░░░░   80%
+JavaScript        ████████████████░░░░   80%
+Processos e PCP   ███████████████░░░░░   75%
+Flask             ██████████████░░░░░░   70%
+SQL               █████████████░░░░░░░   65%
+React             ████████████░░░░░░░░   60%
+```
+
+---
+
+## ◈ Projetos
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🧊 Krovan Steam
-Editor web de modelos 3D voltado para **impressão 3D**, direto no navegador.
+<img src="https://img.shields.io/badge/Em%20constru%C3%A7%C3%A3o-A371F7?style=flat-square"/>
 
-`TypeScript` `JavaScript` `3D`
+Editor de modelos 3D para impressão que segue instruções escritas: pedir um segurador de copos funcional resulta no modelo com especificações, partes e arquivos do projeto. Visual cyberpunk em bordô, roxo e rosa.
+
+`Modelos 3D` `Impressão 3D` `Web`
 
 </td>
 <td width="50%" valign="top">
 
-### 🖥️ DeskPy
-Ferramenta de **acesso e suporte remoto** em Python, distribuída como CLI instalável via `pip`.
+### 📖 Grimório da Leitura
+<img src="https://img.shields.io/badge/Jogo%20educativo-58A6FF?style=flat-square"/>
 
-`Python` `Redes` `CLI`
+Jogo de leitura em voz alta com visual de biblioteca arcana de RPG. O aluno lê palavras e frases e o sistema confere a pronúncia por reconhecimento de fala, com níveis de rigor e relatório final para imprimir.
+
+`HTML` `CSS` `JavaScript` `Web Speech API`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📋 Avalia FRG
-Sistema web de **avaliação docente** para a rede de ensino.
+### 📟 Mural E-Ink
+<img src="https://img.shields.io/badge/Para%20Kindle-3FB950?style=flat-square"/>
 
-`Python` `Web` `Educação`
+Mural de mensagens para duas pessoas, pensado para o navegador do Kindle e telas E-Ink. HTML e CSS puros, alto contraste e coluna única, com Flask no servidor.
+
+`Python` `Flask` `HTML` `CSS`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔗 SandSteam
-Plataforma web para **comunicação entre agentes de IA**, hospedada no Render.
+### 🖥️ DeskPy
+<img src="https://img.shields.io/badge/Ferramenta%20CLI-58A6FF?style=flat-square"/>
 
-`Python` `IA` `API`
+Ferramenta de acesso e suporte remoto em Python, distribuída como programa de terminal instalável via `pip`.
+
+`Python` `Redes` `CLI`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### ☀️ TCC SCADA × PCP
+<img src="https://img.shields.io/badge/Acad%C3%AAmico-A371F7?style=flat-square"/>
+
+Trabalho de conclusão de curso sobre a integração do SCADA na fabricação de painéis solares, aplicada ao PCP. Empresa fictícia SolarTech, métodos Canvas, SMART e Ishikawa, análise do antes e depois e estimativa de ROI, com relatório em ABNT.
+
+`SCADA` `PCP` `ABNT` `Trabalho em grupo`
 
 </td>
 </tr>
 </table>
 
-<sub>🔒 Alguns projetos são privados. Quer conhecer melhor? Me chama!</sub>
+<sub>🔒 Alguns repositórios são privados. Quer ver algum projeto de perto? Fala comigo.</sub>
 
 ---
 
-## 📊 Estatísticas
+## ⟡ Trajetória
+
+```text
+  ●  FORMAÇÃO   Planejamento e Controle da Produção
+  │             Curso em andamento, com TCC sobre a integração do SCADA ao PCP.
+  │
+  ●  PROJETOS   Aplicações web em português
+  │             Ferramentas em HTML, JavaScript, React e Python, do texto à tela.
+  │
+  ◉  AGORA      Meu portfólio
+                Flask, SQLite e um painel de edição próprio, com tema e widgets editáveis.
+```
+
+---
+
+## ◇ Atividade
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=SnoopBoby&theme=tokyonight&hide_border=true&locale=pt_BR" />
+<img src="https://streak-stats.demolab.com?user=SnoopBoby&locale=pt_BR&hide_border=true&background=0D1117&ring=58A6FF&fire=A371F7&currStreakNum=E6EDF3&sideNums=58A6FF&currStreakLabel=A371F7&sideLabels=8B949E&dates=8B949E&stroke=30363D" />
 
 </div>
 
 ---
 
-## 📫 Contato
-
 <div align="center">
 
-<a href="https://github.com/SnoopBoby"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+### Vamos conversar?
+
+<a href="https://github.com/SnoopBoby"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=58A6FF"/></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A371F7,100:58A6FF&height=110&section=footer" width="100%"/>
