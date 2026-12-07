@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:A371F7&height=210&section=header&text=Xavier&fontSize=72&fontColor=0D1117&animation=fadeIn&fontAlignY=36&desc=Aplica%C3%A7%C3%B5es%20web%20%7C%20Python%20e%20JavaScript%20%7C%20PCP&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://github.com/SnoopBoby">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+Criador+de+aplica%C3%A7%C3%B5es+web;%3E+Desenvolvedor+Python+e+JavaScript;%3E+Estudante+de+Planejamento+e+Controle+da+Produ%C3%A7%C3%A3o" alt="Funções" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=780&lines=%3E+Criador+de+aplica%C3%A7%C3%B5es+web;%3E+Desenvolvedor+Python+e+JavaScript;%3E+Estudante+de+Planejamento+e+Controle+da+Produ%C3%A7%C3%A3o" alt="Funções" />
 </a>
 
 <p>
@@ -24,10 +24,6 @@
 
 <br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### ◉ Agora
 
 | | |
@@ -36,9 +32,6 @@
 | 🛠️ **Fazendo** | Construindo meu portfólio |
 | 📚 **Estudando** | Planejamento e Controle da Produção |
 | 🎯 **Próximo** | Concluir o TCC |
-
-</td>
-<td width="50%" valign="top">
 
 ### ▸ Terminal
 
@@ -53,10 +46,6 @@ xavier@dev:~$ ls ./interesses
 impressao-3d/  desenho-tecnico/
 processos-pcp/  hardware/
 ```
-
-</td>
-</tr>
-</table>
 
 ---
 
